@@ -130,3 +130,16 @@ This project is licensed under the MIT License (see [LICENSE](LICENSE)).
 ### Third-Party Components
 
 This project depends on third-party components (SAM 3, Gradio, Viser, gsplat, PyTorch) that are subject to their own licenses. See [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
+
+## Citation
+
+If you find this work useful for your research, please cite our GitHub repo:
+
+```bibtex
+@misc{er2026segmentThat,
+    title = {SegmentThat: Interactive Gaussian Splat Segmentation},
+    author = {Eroglu, Sevinc},
+    howpublished = {\url{https://github.com/FilmakademieRnd/SegmentThat}},
+    year = {2026}
+}
+```
